@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123d32">
+  <meta name="description" content="الصفحة الرسمية لمنصات لجنة مصلى الطلبة خالد بن الوليد">
+  <title>لجنة مصلى الطلبة خالد بن الوليد</title>
+  <style>
+    :root { --green:#123d32; --gold:#c9ad70; --cream:#f6f5ef; --ink:#20352e; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; padding:28px 16px; display:grid; place-items:center;
+      color:var(--ink); background:radial-gradient(circle at 10% 10%,rgba(201,173,112,.13),transparent 28%),
+      radial-gradient(circle at 90% 90%,rgba(28,89,71,.10),transparent 30%),var(--cream);
+      font-family:Tahoma,Arial,sans-serif;
+    }
+    .page { width:min(100%,440px); overflow:hidden; border-radius:25px; background:#fff;
+      box-shadow:0 18px 55px rgba(18,61,50,.13); }
+    header { position:relative; padding:30px 24px 34px; text-align:center; color:white;
+      background:linear-gradient(145deg,#123d32,#0d2d26); isolation:isolate; }
+    header::before,header::after { content:""; position:absolute; z-index:-1; width:150px;height:150px;
+      border:1px solid rgba(201,173,112,.20);transform:rotate(45deg); }
+    header::before {top:-100px;right:-65px} header::after {bottom:-110px;left:-75px}
+    .logo { display:block; width: min(72%, 210px); max-height:190px; object-fit:contain;
+      margin:0 auto 14px; }
+    h1 { margin:0; font-size:clamp(20px,5vw,25px); line-height:1.6; font-weight:700; }
+    .subtitle { margin:7px 0 0; color:#e4d7b8; font-size:14px; }
+    main {padding:27px 22px 24px}
+    .intro {margin:0 0 20px;text-align:center;color:#65736c;font-size:14px;line-height:1.8}
+    .links {display:grid;gap:12px}
+    .link {min-height:58px;display:flex;align-items:center;gap:13px;padding:13px 16px;
+      border:1px solid #e8ece8;border-radius:14px;color:var(--green);background:#fff;
+      text-decoration:none;font-size:16px;font-weight:700;transition:transform .18s,border-color .18s,background .18s}
+    .link:hover,.link:focus-visible {transform:translateY(-2px);border-color:#b8cbbf;background:#f8fbf8;outline:none}
+    .icon {width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border-radius:10px;
+      color:white;font-size:17px;direction:ltr}
+    .instagram {background:linear-gradient(135deg,#7638a8,#d74776,#f1a34b)}
+    .facebook {background:#1877f2;font-family:Arial,sans-serif}
+    .arrow {margin-right:auto;color:#8b9b91;font-size:20px}
+    footer {padding:0 20px 24px;text-align:center;color:#7b8981;font-size:12px;line-height:1.8}
+    .ornament {color:var(--gold);letter-spacing:5px;margin-bottom:8px}
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <img class="logo" src="logo.webp" alt="شعار لجنة مصلى الطلبة خالد بن الوليد">
+      <h1>مصلى الطلبة<br>خالد بن الوليد</h1>
+      <p class="subtitle">لجنة مصلى الطلبة</p>
+    </header>
+    <main>
+      <p class="intro">مرحباً بكم في منصاتنا الرقمية<br>تابعوا أنشطتنا وإعلاناتنا عبر الروابط التالية</p>
+      <nav class="links" aria-label="حسابات لجنة المصلى">
+        <a class="link" href="https://www.instagram.com/mosalla_khaledbnalwalid_11/" target="_blank" rel="noopener noreferrer">
+          <span class="icon instagram" aria-hidden="true">◎</span><span>Instagram</span><span class="arrow" aria-hidden="true">←</span>
+        </a>
+        <a class="link" href="https://www.facebook.com/share/g/1GHjrg8gxk/" target="_blank" rel="noopener noreferrer">
+          <span class="icon facebook" aria-hidden="true">f</span><span>مجموعة Facebook</span><span class="arrow" aria-hidden="true">←</span>
+        </a>
+      </nav>
+    </main>
+    <footer><div class="ornament" aria-hidden="true">✦ ✦ ✦</div>نسأل الله أن يجعل هذا العمل نافعاً ومباركاً</footer>
+  </article>
+</body>
+</html>
